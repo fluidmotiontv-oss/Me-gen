@@ -1,0 +1,6 @@
+{
+  "name": "Media Architect & Digital Content Studio",
+  "description": "Translate raw drafts, academic essays, and innovative concepts into ready-to-publish e-book packaging, storefront copy, media scripts, and promotional snippets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
